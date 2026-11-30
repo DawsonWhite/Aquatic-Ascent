@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cqgbih22n6g1v" path="res://src/player/player.gd" id="1_4anbu"]
 [ext_resource type="Texture2D" uid="uid://b5dpdapekg7d2" path="res://assets/programmer art/Diver Idle.png" id="1_mf2ua"]
 [ext_resource type="Texture2D" uid="uid://clyoqhb456wb0" path="res://assets/programmer art/DiverMoving-Sheet.png" id="2_244u8"]
+[ext_resource type="AudioStream" uid="uid://jlrmliicxpt6" path="res://assets/audio/JumpSound.wav" id="4_244u8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mf2ua"]
 atlas = ExtResource("2_244u8")
@@ -62,5 +63,9 @@ shape = SubResource("RectangleShape2D_sr1k1")
 [node name="OutOfO2" type="Timer" parent="." unique_id=448888041]
 wait_time = 4.966
 autostart = true
+
+[node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=481250605]
+stream = ExtResource("4_244u8")
+volume_db = -5.0
 
 [connection signal="timeout" from="OutOfO2" to="." method="_on_out_of_o_2_timeout"]
