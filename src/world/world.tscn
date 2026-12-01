@@ -10,8 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://dkf84s80q8wn6" path="res://src/objects/hazards/fih.tscn" id="6_l0av5"]
 [ext_resource type="Script" uid="uid://c4lqcxbglhs0y" path="res://src/world/ui.gd" id="7_5kmgb"]
 [ext_resource type="AudioStream" uid="uid://bwievnk1lry6" path="res://assets/audio/Underwater_Audio.wav" id="10_jsigt"]
-[ext_resource type="PackedScene" uid="uid://5jlc4yaduft2" path="res://src/objects/platforms/moving/moving_platform.tscn" id="11_jsigt"]
 [ext_resource type="PackedScene" uid="uid://drpqa5j4fagen" path="res://src/ui/pause_screen.tscn" id="11_jsigt"]
+[ext_resource type="PackedScene" uid="uid://bpkiun780jd56" path="res://src/ui/end_screen.tscn" id="12_lid7q"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_43c6p"]
 texture = ExtResource("2_bsf3i")
@@ -157,13 +157,14 @@ next_tank = NodePath("../GameEnd")
 position = Vector2(1081, -5554)
 
 [node name="MovingPlatform" parent="CheckPoints" unique_id=252405299 instance=ExtResource("11_jsigt")]
-position = Vector2(391, -5613)
 
 [node name="BreakingPlatform" parent="CheckPoints" unique_id=986932841 instance=ExtResource("5_43c6p")]
 position = Vector2(605, -5510)
 
-[node name="GameEnd" parent="CheckPoints" unique_id=447426580 instance=ExtResource("3_jte2u")]
+[node name="GameEnd" parent="CheckPoints" unique_id=447426580 node_paths=PackedStringArray("end_screen") instance=ExtResource("3_jte2u")]
 position = Vector2(787, -7122)
+is_final_tank = true
+end_screen = NodePath("../../end_screen")
 
 [node name="FihCollector" type="Node" parent="." unique_id=1903409629]
 
@@ -191,49 +192,34 @@ position = Vector2(1073, -6013)
 [node name="MovingPlatforms" type="Node" parent="." unique_id=1053074507]
 
 [node name="MovingPlatform" parent="MovingPlatforms" unique_id=814030445 instance=ExtResource("11_jsigt")]
-position = Vector2(436, -5082)
 
 [node name="MovingPlatform2" parent="MovingPlatforms" unique_id=318427397 instance=ExtResource("11_jsigt")]
-position = Vector2(197, -5165)
 
 [node name="MovingPlatform3" parent="MovingPlatforms" unique_id=1329833668 instance=ExtResource("11_jsigt")]
-position = Vector2(432, -5384)
 
 [node name="MovingPlatform4" parent="MovingPlatforms" unique_id=174779230 instance=ExtResource("11_jsigt")]
-position = Vector2(810, -5439)
 
 [node name="MovingPlatform5" parent="MovingPlatforms" unique_id=1462143721 instance=ExtResource("11_jsigt")]
-position = Vector2(905, -5609)
 
 [node name="MovingPlatform6" parent="MovingPlatforms" unique_id=1005443169 instance=ExtResource("11_jsigt")]
-position = Vector2(711, -5992)
 
 [node name="MovingPlatform7" parent="MovingPlatforms" unique_id=438186893 instance=ExtResource("11_jsigt")]
-position = Vector2(797, -6219)
 
 [node name="MovingPlatform8" parent="MovingPlatforms" unique_id=1480328735 instance=ExtResource("11_jsigt")]
-position = Vector2(572, -6290)
 
 [node name="MovingPlatform9" parent="MovingPlatforms" unique_id=2077478020 instance=ExtResource("11_jsigt")]
-position = Vector2(794, -6368)
 
 [node name="MovingPlatform10" parent="MovingPlatforms" unique_id=972966176 instance=ExtResource("11_jsigt")]
-position = Vector2(573, -6446)
 
 [node name="MovingPlatform11" parent="MovingPlatforms" unique_id=885056325 instance=ExtResource("11_jsigt")]
-position = Vector2(356, -6526)
 
 [node name="MovingPlatform13" parent="MovingPlatforms" unique_id=466541159 instance=ExtResource("11_jsigt")]
-position = Vector2(351, -6660)
 
 [node name="MovingPlatform14" parent="MovingPlatforms" unique_id=651771253 instance=ExtResource("11_jsigt")]
-position = Vector2(353, -6791)
 
 [node name="MovingPlatform15" parent="MovingPlatforms" unique_id=1534010882 instance=ExtResource("11_jsigt")]
-position = Vector2(344, -7093)
 
 [node name="MovingPlatform16" parent="MovingPlatforms" unique_id=750286070 instance=ExtResource("11_jsigt")]
-position = Vector2(350, -6919)
 
 [node name="Ui" type="CanvasLayer" parent="." unique_id=1575439213]
 script = ExtResource("7_5kmgb")
@@ -248,3 +234,5 @@ stream = ExtResource("10_jsigt")
 max_distance = 20000.0
 
 [node name="pause_screen" parent="." unique_id=1958919958 instance=ExtResource("11_jsigt")]
+
+[node name="end_screen" parent="." unique_id=1598424991 instance=ExtResource("12_lid7q")]

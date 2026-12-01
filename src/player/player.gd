@@ -70,14 +70,11 @@ func respawn() -> void:
 
 
 func update_animations(direction: float) -> void:
-	# 1. Flip the sprite based on movement direction
 	if direction > 0:
 		animated_sprite.flip_h = false
 	elif direction < 0:
 		animated_sprite.flip_h = true
 
-	# 2. Play the right animation
-	if is_on_floor():
 		if direction != 0:
 			animated_sprite.play("Moving")
 		else:
@@ -85,5 +82,4 @@ func update_animations(direction: float) -> void:
 
 func _on_out_of_o_2_timeout() -> void:
 	respawn()
-	#move this to a die function
 	

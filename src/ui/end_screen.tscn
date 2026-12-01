@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bpkiun780jd56"]
+
+[ext_resource type="Script" uid="uid://bxk10di3bgtiq" path="res://src/ui/end_screen.gd" id="1_36an2"]
+[ext_resource type="Texture2D" uid="uid://c3b3y5eosmmwq" path="res://assets/programmer art/WaterBackground.png" id="1_siwbk"]
+
+[node name="end_screen" type="CanvasLayer" unique_id=1598424991]
+process_mode = 3
+script = ExtResource("1_36an2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=458543780]
+position = Vector2(576, 323.99994)
+scale = Vector2(1.8978584, 0.6893617)
+texture = ExtResource("1_siwbk")
+
+[node name="Label" type="Label" parent="." unique_id=1834297912]
+offset_left = 383.0
+offset_top = 65.0
+offset_right = 769.0
+offset_bottom = 202.0
+theme_override_font_sizes/font_size = 100
+text = "The End"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="play_again" type="Button" parent="." unique_id=2093718767]
+offset_left = 422.0
+offset_top = 255.0
+offset_right = 729.0
+offset_bottom = 346.0
+theme_override_font_sizes/font_size = 60
+text = "Play Again"
+
+[node name="quit" type="Button" parent="." unique_id=1329591777]
+offset_left = 423.0
+offset_top = 384.0
+offset_right = 730.0
+offset_bottom = 475.0
+theme_override_font_sizes/font_size = 60
+text = "Quit"
+
+[connection signal="pressed" from="play_again" to="." method="_on_play_again_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]
