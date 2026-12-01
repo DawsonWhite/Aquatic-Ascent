@@ -9,6 +9,7 @@ const FALL_GRAVITY = 500
 var knockback = 0
 @onready var o2_timer = $OutOfO2
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var jump_sound: AudioStreamPlayer2D = $JumpSound
 var checkpoint_position: Vector2
 var checkpoint_o2: float
 
@@ -34,8 +35,13 @@ func _physics_process(delta: float) -> void:
 		else:
 			velocity.y += FALL_GRAVITY * delta
 
+	if Input.is_key_pressed(KEY_R):
+		respawn()
+
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
+		jump_sound.pitch_scale = randf_range(0.9, 1.1)
+		jump_sound.play()
 		
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
@@ -80,3 +86,4 @@ func update_animations(direction: float) -> void:
 func _on_out_of_o_2_timeout() -> void:
 	respawn()
 	#move this to a die function
+	
