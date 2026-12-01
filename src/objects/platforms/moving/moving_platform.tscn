@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://5jlc4yaduft2"]
 
 [ext_resource type="Script" uid="uid://dwnbxdrs8jlfe" path="res://src/objects/platforms/moving/moving_platform.gd" id="1_keipp"]
-[ext_resource type="Texture2D" uid="uid://cdr6au7vsm0ku" path="res://assets/programmer art/Platform 2.png" id="2_t4evp"]
+[ext_resource type="Texture2D" uid="uid://bjhge5xodlyis" path="res://assets/programmer art/MovingPlatform.png" id="2_keipp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_utsmv"]
 size = Vector2(96, 32)
@@ -14,12 +14,12 @@ position = Vector2(32, 0)
 shape = SubResource("RectangleShape2D_utsmv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=996720767]
-texture = ExtResource("2_t4evp")
+texture = ExtResource("2_keipp")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1264218157]
 position = Vector2(64, 0)
-texture = ExtResource("2_t4evp")
+texture = ExtResource("2_keipp")
 
 [node name="Sprite2D3" type="Sprite2D" parent="." unique_id=769533537]
 position = Vector2(32, 0)
-texture = ExtResource("2_t4evp")
+texture = ExtResource("2_keipp")
