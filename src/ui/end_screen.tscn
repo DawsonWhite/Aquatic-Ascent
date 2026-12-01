@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bpkiun780jd56"]
+
+[ext_resource type="Script" uid="uid://bxk10di3bgtiq" path="res://src/ui/end_screen.gd" id="1_36an2"]
+[ext_resource type="Texture2D" uid="uid://c3b3y5eosmmwq" path="res://assets/art/WaterBackground.png" id="2_fqw7y"]
+
+[node name="end_screen" type="CanvasLayer" unique_id=1491789569]
+process_mode = 3
+script = ExtResource("1_36an2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1336619829]
+position = Vector2(575.99994, 324)
+scale = Vector2(1.8978583, 0.68936163)
+texture = ExtResource("2_fqw7y")
+
+[node name="Label" type="Label" parent="." unique_id=1340981863]
+offset_left = 384.0
+offset_top = 64.0
+offset_right = 770.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 100
+text = "The End"
+
+[node name="startOver" type="Button" parent="." unique_id=1231296126]
+offset_left = 414.0
+offset_top = 247.0
+offset_right = 741.0
+offset_bottom = 338.0
+theme_override_font_sizes/font_size = 60
+text = "Start Over"
+
+[node name="quit" type="Button" parent="." unique_id=1907344897]
+offset_left = 413.0
+offset_top = 379.0
+offset_right = 740.0
+offset_bottom = 470.0
+theme_override_font_sizes/font_size = 60
+text = "Quit"
+
+[connection signal="pressed" from="startOver" to="." method="_on_start_over_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

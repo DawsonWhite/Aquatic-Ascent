@@ -1,9 +1,23 @@
 [gd_scene format=4 uid="uid://l63301k3cgnc"]
 
+<<<<<<< Updated upstream
+=======
+[ext_resource type="Script" uid="uid://bwwdbs6c72isk" path="res://src/world/world.gd" id="1_ocs7n"]
+[ext_resource type="Texture2D" uid="uid://c3b3y5eosmmwq" path="res://assets/art/WaterBackground.png" id="1_wg6dd"]
+>>>>>>> Stashed changes
 [ext_resource type="PackedScene" uid="uid://qxyuvv4jesyq" path="res://src/player/player.tscn" id="2_6fy3g"]
-[ext_resource type="Texture2D" uid="uid://cdr6au7vsm0ku" path="res://assets/programmer art/Platform 2.png" id="2_bsf3i"]
+[ext_resource type="Texture2D" uid="uid://cdr6au7vsm0ku" path="res://assets/art/Platform 2.png" id="2_bsf3i"]
 [ext_resource type="PackedScene" uid="uid://dlu3np51ssqdm" path="res://src/player/OxygenTank.tscn" id="3_jte2u"]
 [ext_resource type="Script" uid="uid://ctc58almfrwci" path="res://src/world/camera_2d.gd" id="4_bsf3i"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="PackedScene" uid="uid://cva37203ixj1s" path="res://src/objects/platforms/breaking/breaking_platform.tscn" id="5_43c6p"]
+[ext_resource type="PackedScene" uid="uid://dkf84s80q8wn6" path="res://src/objects/hazards/fih.tscn" id="6_l0av5"]
+[ext_resource type="Script" uid="uid://c4lqcxbglhs0y" path="res://src/world/ui.gd" id="7_5kmgb"]
+[ext_resource type="AudioStream" uid="uid://bwievnk1lry6" path="res://assets/audio/Underwater_Audio.wav" id="10_jsigt"]
+[ext_resource type="PackedScene" uid="uid://drpqa5j4fagen" path="res://src/ui/pause_screen.tscn" id="11_jsigt"]
+[ext_resource type="PackedScene" uid="uid://bpkiun780jd56" path="res://src/ui/end_screen.tscn" id="12_lid7q"]
+>>>>>>> Stashed changes
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_43c6p"]
 texture = ExtResource("2_bsf3i")
@@ -28,7 +42,11 @@ tile_map_data = PackedByteArray("AAD6/wAAAAAAAAAAAAD6/wEAAAAAAAEAAAD7/wAAAAABAAA
 tile_set = SubResource("TileSet_utsmv")
 
 [node name="Player" parent="." unique_id=811524443 instance=ExtResource("2_6fy3g")]
+<<<<<<< Updated upstream
 position = Vector2(12, -34)
+=======
+position = Vector2(45, -16)
+>>>>>>> Stashed changes
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=602521423 node_paths=PackedStringArray("player_node")]
 limit_left = 5
@@ -42,5 +60,109 @@ player_node = NodePath("../Player")
 position = Vector2(265, -29)
 next_tank = NodePath("../OxygenTank2")
 
+<<<<<<< Updated upstream
 [node name="OxygenTank2" parent="." unique_id=1809153682 instance=ExtResource("3_jte2u")]
 position = Vector2(521, -1385)
+=======
+[node name="BreakingPlatform5" parent="BreakingPlatforms" unique_id=1489395164 instance=ExtResource("5_43c6p")]
+position = Vector2(365, -3299)
+
+[node name="BreakingPlatform6" parent="BreakingPlatforms" unique_id=1838610697 instance=ExtResource("5_43c6p")]
+position = Vector2(181, -3348)
+
+[node name="BreakingPlatform7" parent="BreakingPlatforms" unique_id=1412708990 instance=ExtResource("5_43c6p")]
+position = Vector2(365, -3426)
+
+[node name="BreakingPlatform8" parent="BreakingPlatforms" unique_id=1315382774 instance=ExtResource("5_43c6p")]
+position = Vector2(192, -3477)
+
+[node name="BreakingPlatform" parent="BreakingPlatforms" unique_id=1581052259 instance=ExtResource("5_43c6p")]
+position = Vector2(136, -2281)
+
+[node name="BreakingPlatform2" parent="BreakingPlatforms" unique_id=45308721 instance=ExtResource("5_43c6p")]
+position = Vector2(441, -2611)
+
+[node name="BreakingPlatform3" parent="BreakingPlatforms" unique_id=32490659 instance=ExtResource("5_43c6p")]
+position = Vector2(687, -2774)
+
+[node name="BreakingPlatform4" parent="BreakingPlatforms" unique_id=1638292743 instance=ExtResource("5_43c6p")]
+position = Vector2(409, -3161)
+
+[node name="BreakingPlatform9" parent="BreakingPlatforms" unique_id=1410714321 instance=ExtResource("5_43c6p")]
+position = Vector2(193, -3913)
+
+[node name="BreakingPlatform10" parent="BreakingPlatforms" unique_id=2004730369 instance=ExtResource("5_43c6p")]
+position = Vector2(343, -4226)
+
+[node name="BreakingPlatform11" parent="BreakingPlatforms" unique_id=1532444238 instance=ExtResource("5_43c6p")]
+position = Vector2(522, -4656)
+
+[node name="CheckPoints" type="Node" parent="." unique_id=1384010334]
+
+[node name="L1Start" parent="CheckPoints" unique_id=1737238485 node_paths=PackedStringArray("next_tank") instance=ExtResource("3_jte2u")]
+position = Vector2(367, -59)
+next_tank = NodePath("../L2Start")
+
+[node name="L2Start" parent="CheckPoints" unique_id=1809153682 node_paths=PackedStringArray("next_tank") instance=ExtResource("3_jte2u")]
+position = Vector2(889, -1968)
+next_tank = NodePath("../L3Start")
+
+[node name="L1Checkpoint1" parent="CheckPoints" unique_id=2121985397 instance=ExtResource("3_jte2u")]
+position = Vector2(84, -758)
+
+[node name="L1Checkpoint2" parent="CheckPoints" unique_id=957390546 instance=ExtResource("3_jte2u")]
+position = Vector2(839, -1208)
+
+[node name="L2Checkpoint1" parent="CheckPoints" unique_id=1267715187 instance=ExtResource("3_jte2u")]
+position = Vector2(631, -2681)
+
+[node name="L2Checkpoint2" parent="CheckPoints" unique_id=1442487701 instance=ExtResource("3_jte2u")]
+position = Vector2(293, -3348)
+
+[node name="L3Start" parent="CheckPoints" unique_id=802137618 node_paths=PackedStringArray("next_tank") instance=ExtResource("3_jte2u")]
+position = Vector2(91, -3669)
+next_tank = NodePath("../L3End")
+
+[node name="L3Checkpoint1" parent="CheckPoints" unique_id=149502942 instance=ExtResource("3_jte2u")]
+position = Vector2(84, -4082)
+
+[node name="L3Checkpoint2" parent="CheckPoints" unique_id=704182860 instance=ExtResource("3_jte2u")]
+position = Vector2(643, -4373)
+
+[node name="L3End" parent="CheckPoints" unique_id=1498873315 node_paths=PackedStringArray("end_screen") instance=ExtResource("3_jte2u")]
+position = Vector2(470, -5027)
+is_final_tank = true
+end_screen = NodePath("../../end_screen")
+
+[node name="FihCollector" type="Node" parent="." unique_id=1903409629]
+
+[node name="Fih" parent="FihCollector" unique_id=1724412506 instance=ExtResource("6_l0av5")]
+position = Vector2(547, -3769)
+
+[node name="Fih2" parent="FihCollector" unique_id=485200319 instance=ExtResource("6_l0av5")]
+position = Vector2(78, -4224)
+
+[node name="Fih3" parent="FihCollector" unique_id=411438121 instance=ExtResource("6_l0av5")]
+position = Vector2(355, -4457)
+
+[node name="Fih4" parent="FihCollector" unique_id=2088521784 instance=ExtResource("6_l0av5")]
+position = Vector2(86, -4604)
+
+[node name="Fih5" parent="FihCollector" unique_id=934220662 instance=ExtResource("6_l0av5")]
+position = Vector2(538, -4458)
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=1575439213]
+script = ExtResource("7_5kmgb")
+
+[node name="OxygenLevel" type="ProgressBar" parent="Ui" unique_id=1978108721]
+offset_right = 103.0
+offset_bottom = 27.0
+max_value = 30.0
+
+[node name="BGMusic" type="AudioStreamPlayer2D" parent="." unique_id=1184952911]
+stream = ExtResource("10_jsigt")
+
+[node name="pause_screen" parent="." unique_id=1958919958 instance=ExtResource("11_jsigt")]
+
+[node name="end_screen" parent="." unique_id=1491789569 instance=ExtResource("12_lid7q")]
+>>>>>>> Stashed changes

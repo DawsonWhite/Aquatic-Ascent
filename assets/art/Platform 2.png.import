@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://655c40s7r0oh"
-path="res://.godot/imported/Fih.png-7cff45f3977c507b5056fee2abf09a73.ctex"
+uid="uid://cdr6au7vsm0ku"
+path="res://.godot/imported/Platform 2.png-3476ad2da0ff5e3b74be3ff241c53dee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/programmer art/Fih.png"
-dest_files=["res://.godot/imported/Fih.png-7cff45f3977c507b5056fee2abf09a73.ctex"]
+source_file="res://assets/art/Platform 2.png"
+dest_files=["res://.godot/imported/Platform 2.png-3476ad2da0ff5e3b74be3ff241c53dee.ctex"]
 
 [params]
 

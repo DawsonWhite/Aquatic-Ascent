@@ -1,8 +1,14 @@
 [gd_scene format=3 uid="uid://qxyuvv4jesyq"]
 
 [ext_resource type="Script" uid="uid://cqgbih22n6g1v" path="res://src/player/player.gd" id="1_4anbu"]
+<<<<<<< Updated upstream
 [ext_resource type="Texture2D" uid="uid://b5dpdapekg7d2" path="res://assets/programmer art/Diver Idle.png" id="1_mf2ua"]
 [ext_resource type="Texture2D" uid="uid://clyoqhb456wb0" path="res://assets/programmer art/DiverMoving-Sheet.png" id="2_244u8"]
+=======
+[ext_resource type="Texture2D" uid="uid://b5dpdapekg7d2" path="res://assets/art/Diver Idle.png" id="1_mf2ua"]
+[ext_resource type="Texture2D" uid="uid://clyoqhb456wb0" path="res://assets/art/DiverMoving-Sheet.png" id="2_244u8"]
+[ext_resource type="AudioStream" uid="uid://jlrmliicxpt6" path="res://assets/audio/JumpSound.wav" id="4_244u8"]
+>>>>>>> Stashed changes
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mf2ua"]
 atlas = ExtResource("2_244u8")

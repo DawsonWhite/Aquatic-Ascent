@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdr6au7vsm0ku"
-path="res://.godot/imported/Platform 2.png-b84b07d3587d7b622414ee7004f7f989.ctex"
+uid="uid://cp7qgh1txpnb7"
+path="res://.godot/imported/breakable platform.png-bd5cc6ccb70c2ae9b3c4ef60af0ba756.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/programmer art/Platform 2.png"
-dest_files=["res://.godot/imported/Platform 2.png-b84b07d3587d7b622414ee7004f7f989.ctex"]
+source_file="res://assets/art/breakable platform.png"
+dest_files=["res://.godot/imported/breakable platform.png-bd5cc6ccb70c2ae9b3c4ef60af0ba756.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpaacmeik7fmq"
-path="res://.godot/imported/Oxygen.png-e5001903d3ae62ab04af19db518cc793.ctex"
+uid="uid://c3b3y5eosmmwq"
+path="res://.godot/imported/WaterBackground.png-eaf1004d7197eb50394f2895bc5aca8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/programmer art/Oxygen.png"
-dest_files=["res://.godot/imported/Oxygen.png-e5001903d3ae62ab04af19db518cc793.ctex"]
+source_file="res://assets/art/WaterBackground.png"
+dest_files=["res://.godot/imported/WaterBackground.png-eaf1004d7197eb50394f2895bc5aca8c.ctex"]
 
 [params]
 
